@@ -1,24 +1,26 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "Prevailing Wage Packages by County: California and Washington (2026)"
+title: "Prevailing Wage Packages by County: California, Washington and New York (2026)"
 authors:
   - name: "Prevailing Wage Data"
     website: "https://prevailingwagedata.com"
     email: "contact@prevailingwagedata.com"
-version: "1.0.0"
+version: "2.0.0"
 date-released: "2026-12-05"
 doi: "10.5281/zenodo.24856829"
 license: CC-BY-4.0
 url: "https://prevailingwagedata.com/reports/prevailing-wage-report-2026"
 abstract: >-
   County-level prevailing wage rates (basic rate, fringe and total hourly
-  package) for six construction trades in 57 California and 39 Washington
-  counties, compiled from the official DIR and L&I determinations.
+  package) for six construction trades in 57 California, 39 Washington and 62
+  New York counties, compiled from the official DIR, L&I and NYSDOL
+  determinations.
 keywords:
   - prevailing wage
   - construction wages
   - public works
   - California
   - Washington
+  - New York
   - labor economics

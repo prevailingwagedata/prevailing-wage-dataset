@@ -1,15 +1,39 @@
 {
-  "title": "Prevailing Wage Packages by County: California and Washington (2026)",
+  "title": "Prevailing Wage Packages by County: California, Washington and New York (2026)",
   "upload_type": "dataset",
-  "description": "<p>County-level prevailing wage rates (basic hourly rate, fringe and total hourly package) for six construction trades in 57 California and 39 Washington counties, compiled only from the official California DIR (period 2026-2) and Washington L&amp;I journey-level determinations. 547 rows, CSV with Frictionless schema.</p><p>Companion report with tables and findings: <a href=\"https://prevailingwagedata.com/reports/prevailing-wage-report-2026\">Prevailing Wage Report 2026</a>.</p>",
-  "creators": [{ "name": "Prevailing Wage Data" }],
+  "description": "<p>County-level prevailing wage rates (basic hourly rate, fringe and total hourly package) for six construction trades in 57 California, 39 Washington and 62 New York counties, compiled only from the official California DIR (period 2026-2), Washington L&amp;I journey-level and New York NYSDOL Article 8 (2026-2027) determinations. 803 rows, CSV with Frictionless schema. Version 2.0 adds New York State.</p><p>Companion report (California and Washington): <a href=\"https://prevailingwagedata.com/reports/prevailing-wage-report-2026\">Prevailing Wage Report 2026</a>. Current New York rates by county: <a href=\"https://prevailingwagedata.com/new-york\">prevailingwagedata.com/new-york</a>.</p>",
+  "creators": [
+    {
+      "name": "Prevailing Wage Data"
+    }
+  ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "keywords": ["prevailing wage", "construction wages", "public works", "California", "Washington", "labor economics"],
-  "related_identifiers": [
-    { "identifier": "https://prevailingwagedata.com/reports/prevailing-wage-report-2026", "relation": "isSupplementTo", "resource_type": "publication-report" },
-    { "identifier": "https://prevailingwagedata.com", "relation": "isPartOf" }
+  "keywords": [
+    "prevailing wage",
+    "construction wages",
+    "public works",
+    "California",
+    "Washington",
+    "New York",
+    "labor economics"
   ],
-  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://prevailingwagedata.com/reports/prevailing-wage-report-2026",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://prevailingwagedata.com",
+      "relation": "isPartOf"
+    },
+    {
+      "identifier": "https://prevailingwagedata.com/new-york",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ],
+  "version": "2.0.0",
   "language": "eng"
 }
