@@ -1,0 +1,548 @@
+state,county,trade,basic_hourly_rate,fringe,total_hourly_package,rate_issued_or_effective
+CA,Alameda,Electrician (inside wireman),79.25,52.42,131.67,2026-08-22
+CA,Alpine,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Amador,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Butte,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Calaveras,Electrician (inside wireman),53.85,36.88,90.73,2026-08-22
+CA,Colusa,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Del Norte,Electrician (inside wireman),64,36.56,100.56,2026-08-22
+CA,El Dorado,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Fresno,Electrician (inside wireman),52,31.96,83.96,2026-08-22
+CA,Glenn,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Humboldt,Electrician (inside wireman),64,36.56,100.56,2026-08-22
+CA,Imperial,Electrician (inside wireman),64.2,21.65,85.85,2026-08-22
+CA,Inyo,Electrician (inside wireman),76.95,34.2,111.15,2026-08-22
+CA,Kern,Electrician (inside wireman),58.65,23.36,82.01,2026-08-22
+CA,Kings,Electrician (inside wireman),52,31.96,83.96,2026-08-22
+CA,Lake,Electrician (inside wireman),64,36.56,100.56,2026-08-22
+CA,Lassen,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Los Angeles,Electrician (inside wireman),65,38.12,103.12,2026-02-22
+CA,Madera,Electrician (inside wireman),52,31.96,83.96,2026-08-22
+CA,Marin,Electrician (inside wireman),64,36.56,100.56,2026-08-22
+CA,Mariposa,Electrician (inside wireman),53,34.38,87.38,2026-08-22
+CA,Mendocino,Electrician (inside wireman),64,36.56,100.56,2026-08-22
+CA,Merced,Electrician (inside wireman),53,34.38,87.38,2026-08-22
+CA,Modoc,Electrician (inside wireman),48.37,19.77,68.14,2023-02-22
+CA,Mono,Electrician (inside wireman),76.95,34.2,111.15,2026-08-22
+CA,Monterey,Electrician (inside wireman),77.45,35.14,112.59,2026-02-22
+CA,Napa,Electrician (inside wireman),63.81,34.37,98.18,2026-08-22
+CA,Nevada,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Orange,Electrician (inside wireman),62.76,27.5,90.26,2026-08-22
+CA,Placer,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Plumas,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Riverside,Electrician (inside wireman),57.26,33.4,90.66,2026-02-22
+CA,Sacramento,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,San Benito,Electrician (inside wireman),77.45,35.14,112.59,2026-02-22
+CA,San Bernardino,Electrician (inside wireman),76.95,34.2,111.15,2026-08-22
+CA,San Diego,Electrician (inside wireman),58.95,21.49,80.44,2026-08-22
+CA,San Francisco,Electrician (inside wireman),95.75,50.41,146.16,2026-08-22
+CA,San Joaquin,Electrician (inside wireman),53.85,36.88,90.73,2026-08-22
+CA,San Luis Obispo,Electrician (inside wireman),59.5,26.18,85.68,2026-02-22
+CA,San Mateo,Electrician (inside wireman),88,55.33,143.33,2026-08-22
+CA,Santa Barbara,Electrician (inside wireman),54.61,25.96,80.57,2026-02-22
+CA,Santa Clara,Electrician (inside wireman),95.53,52.2,147.73,2026-08-22
+CA,Santa Cruz,Electrician (inside wireman),77.45,35.14,112.59,2026-02-22
+CA,Shasta,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Sierra,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Siskiyou,Electrician (inside wireman),48.37,19.77,68.14,2023-02-22
+CA,Solano,Electrician (inside wireman),63.81,34.37,98.18,2026-08-22
+CA,Sonoma,Electrician (inside wireman),64,36.56,100.56,2026-08-22
+CA,Stanislaus,Electrician (inside wireman),53,34.38,87.38,2026-08-22
+CA,Sutter,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Tehama,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Trinity,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Tulare,Electrician (inside wireman),52,31.96,83.96,2026-08-22
+CA,Tuolumne,Electrician (inside wireman),53,34.38,87.38,2026-08-22
+CA,Ventura,Electrician (inside wireman),56.59,32.84,89.43,2026-08-22
+CA,Yolo,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+CA,Yuba,Electrician (inside wireman),53.7,43.07,96.77,2026-08-22
+WA,Adams,Electrician (inside wireman),51,21.39,72.39,2026-09-02
+WA,Asotin,Electrician (inside wireman),63,29.05,92.05,2026-09-02
+WA,Benton,Electrician (inside wireman),63,29.05,92.05,2026-09-02
+WA,Chelan,Electrician (inside wireman),65.3,33.04,98.34,2026-09-02
+WA,Clallam,Electrician (inside wireman),77.93,36.28,114.21,2026-09-02
+WA,Clark,Electrician (inside wireman),68.78,34.33,103.11,2026-03-04
+WA,Columbia,Electrician (inside wireman),63,29.05,92.05,2026-09-02
+WA,Cowlitz,Electrician (inside wireman),68.78,34.33,103.11,2026-03-04
+WA,Douglas,Electrician (inside wireman),65.3,33.04,98.34,2026-09-02
+WA,Ferry,Electrician (inside wireman),51,21.39,72.39,2026-09-02
+WA,Franklin,Electrician (inside wireman),63,29.05,92.05,2026-09-02
+WA,Garfield,Electrician (inside wireman),63,29.05,92.05,2026-09-02
+WA,Grant,Electrician (inside wireman),65.3,33.04,98.34,2026-09-02
+WA,Grays Harbor,Electrician (inside wireman),68.36,28.96,97.32,2026-09-02
+WA,Island,Electrician (inside wireman),65.3,33.04,98.34,2026-09-02
+WA,Jefferson,Electrician (inside wireman),77.93,36.28,114.21,2026-09-02
+WA,King,Electrician (inside wireman),77.93,36.28,114.21,2026-09-02
+WA,Kitsap,Electrician (inside wireman),77.93,36.28,114.21,2026-09-02
+WA,Kittitas,Electrician (inside wireman),63,29.05,92.05,2026-09-02
+WA,Klickitat,Electrician (inside wireman),68.78,34.33,103.11,2026-03-04
+WA,Lewis,Electrician (inside wireman),68.36,28.96,97.32,2026-09-02
+WA,Lincoln,Electrician (inside wireman),51,21.39,72.39,2026-09-02
+WA,Mason,Electrician (inside wireman),68.36,28.96,97.32,2026-09-02
+WA,Okanogan,Electrician (inside wireman),65.3,33.04,98.34,2026-09-02
+WA,Pacific,Electrician (inside wireman),68.36,28.96,97.32,2026-09-02
+WA,Pend Oreille,Electrician (inside wireman),51,21.39,72.39,2026-09-02
+WA,Pierce,Electrician (inside wireman),68.36,28.96,97.32,2026-09-02
+WA,San Juan,Electrician (inside wireman),65.3,33.04,98.34,2026-09-02
+WA,Skagit,Electrician (inside wireman),65.3,33.04,98.34,2026-09-02
+WA,Skamania,Electrician (inside wireman),68.78,34.33,103.11,2026-03-04
+WA,Snohomish,Electrician (inside wireman),65.3,33.04,98.34,2026-09-02
+WA,Spokane,Electrician (inside wireman),51,21.39,72.39,2026-09-02
+WA,Stevens,Electrician (inside wireman),51,21.39,72.39,2026-09-02
+WA,Thurston,Electrician (inside wireman),68.36,28.96,97.32,2026-09-02
+WA,Wahkiakum,Electrician (inside wireman),68.78,34.33,103.11,2026-03-04
+WA,Walla Walla,Electrician (inside wireman),63,29.05,92.05,2026-09-02
+WA,Whatcom,Electrician (inside wireman),65.3,33.04,98.34,2026-09-02
+WA,Whitman,Electrician (inside wireman),51,21.39,72.39,2026-09-02
+WA,Yakima,Electrician (inside wireman),63,29.05,92.05,2026-09-02
+CA,Alameda,Plumber / pipefitter,84.9,51.15,136.05,2026-08-22
+CA,Alpine,Plumber / pipefitter,59.25,41.86,101.11,2026-08-22
+CA,Amador,Plumber / pipefitter,70.37,31.35,101.72,2026-08-22
+CA,Butte,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Calaveras,Plumber / pipefitter,59.25,41.86,101.11,2026-08-22
+CA,Colusa,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Del Norte,Plumber / pipefitter,60.77,38.46,99.23,2025-08-22
+CA,El Dorado,Plumber / pipefitter,70.37,31.35,101.72,2026-08-22
+CA,Fresno,Plumber / pipefitter,55.5,45.61,101.11,2026-08-22
+CA,Glenn,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Humboldt,Plumber / pipefitter,60.77,38.46,99.23,2025-08-22
+CA,Imperial,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,Inyo,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,Kern,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,Kings,Plumber / pipefitter,55.5,45.61,101.11,2026-08-22
+CA,Lake,Plumber / pipefitter,94,55.76,149.76,2026-08-22
+CA,Lassen,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Los Angeles,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,Madera,Plumber / pipefitter,55.5,45.61,101.11,2026-08-22
+CA,Marin,Plumber / pipefitter,94,55.76,149.76,2026-08-22
+CA,Mariposa,Plumber / pipefitter,59.25,41.86,101.11,2026-08-22
+CA,Mendocino,Plumber / pipefitter,94,55.76,149.76,2026-08-22
+CA,Merced,Plumber / pipefitter,59.25,41.86,101.11,2026-08-22
+CA,Modoc,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Mono,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,Monterey,Plumber / pipefitter,58.75,47.76,106.51,2026-08-22
+CA,Napa,Plumber / pipefitter,73.85,41.52,115.37,2026-08-22
+CA,Nevada,Plumber / pipefitter,70.37,31.35,101.72,2026-08-22
+CA,Orange,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,Placer,Plumber / pipefitter,70.37,31.35,101.72,2026-08-22
+CA,Plumas,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Riverside,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,Sacramento,Plumber / pipefitter,70.37,31.35,101.72,2026-08-22
+CA,San Benito,Plumber / pipefitter,83.57,54.47,138.04,2026-08-22
+CA,San Bernardino,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,San Diego,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,San Francisco,Plumber / pipefitter,94,55.76,149.76,2026-08-22
+CA,San Joaquin,Plumber / pipefitter,59.25,41.86,101.11,2026-08-22
+CA,San Luis Obispo,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,San Mateo,Plumber / pipefitter,91.75,42.88,134.63,2026-08-22
+CA,Santa Barbara,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,Santa Clara,Plumber / pipefitter,83.57,54.47,138.04,2026-08-22
+CA,Santa Cruz,Plumber / pipefitter,58.75,47.76,106.51,2026-08-22
+CA,Shasta,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Sierra,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Siskiyou,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Solano,Plumber / pipefitter,73.85,41.52,115.37,2026-08-22
+CA,Sonoma,Plumber / pipefitter,94,55.76,149.76,2026-08-22
+CA,Stanislaus,Plumber / pipefitter,59.25,41.86,101.11,2026-08-22
+CA,Sutter,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Tehama,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Trinity,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+CA,Tulare,Plumber / pipefitter,55.5,45.61,101.11,2026-08-22
+CA,Tuolumne,Plumber / pipefitter,59.25,41.86,101.11,2026-08-22
+CA,Ventura,Plumber / pipefitter,64.83,29.39,94.22,2026-08-22
+CA,Yolo,Plumber / pipefitter,70.37,31.35,101.72,2026-08-22
+CA,Yuba,Plumber / pipefitter,53.75,47.36,101.11,2026-08-22
+WA,Adams,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Asotin,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Benton,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Chelan,Plumber / pipefitter,66.93,36.38,103.31,2026-09-02
+WA,Clallam,Plumber / pipefitter,77.21,36.38,113.59,2026-09-02
+WA,Clark,Plumber / pipefitter,60.65,38.87,99.52,2025-03-05
+WA,Columbia,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Cowlitz,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Douglas,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Ferry,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Franklin,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Garfield,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Grant,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Grays Harbor,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Island,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Jefferson,Plumber / pipefitter,77.21,36.38,113.59,2026-09-02
+WA,King,Plumber / pipefitter,77.21,36.38,113.59,2026-09-02
+WA,Kitsap,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Kittitas,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Klickitat,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Lewis,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Lincoln,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Mason,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Okanogan,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Pacific,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Pend Oreille,Plumber / pipefitter,53.39,23.38,76.77,2026-09-02
+WA,Pierce,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,San Juan,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Skagit,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Skamania,Plumber / pipefitter,60.65,38.87,99.52,2025-03-05
+WA,Snohomish,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Spokane,Plumber / pipefitter,53.39,23.38,76.77,2026-09-02
+WA,Stevens,Plumber / pipefitter,53.39,23.38,76.77,2026-09-02
+WA,Thurston,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Wahkiakum,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Walla Walla,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Whatcom,Plumber / pipefitter,70.22,29.65,99.87,2026-09-02
+WA,Whitman,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+WA,Yakima,Plumber / pipefitter,65.2,38.21,103.41,2026-09-02
+CA,Alameda,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Alpine,Sheet metal worker,52.34,48.83,101.17,2026-08-22
+CA,Amador,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Butte,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Calaveras,Sheet metal worker,52.34,48.83,101.17,2026-08-22
+CA,Colusa,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Del Norte,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,El Dorado,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Fresno,Sheet metal worker,47.93,54.49,102.42,2026-08-22
+CA,Glenn,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Humboldt,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Inyo,Sheet metal worker,65.31,31.67,96.98,2026-08-22
+CA,Kern,Sheet metal worker,54.13,30.46,84.59,2026-08-22
+CA,Kings,Sheet metal worker,47.93,54.49,102.42,2026-08-22
+CA,Lake,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Lassen,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Los Angeles,Sheet metal worker,65.31,31.67,96.98,2026-08-22
+CA,Madera,Sheet metal worker,47.93,54.49,102.42,2026-08-22
+CA,Marin,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Mariposa,Sheet metal worker,17.57,35.69,53.26,2019-02-22
+CA,Mendocino,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Merced,Sheet metal worker,50.52,54.23,104.75,2026-08-22
+CA,Modoc,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Mono,Sheet metal worker,65.31,31.67,96.98,2026-08-22
+CA,Napa,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Nevada,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Orange,Sheet metal worker,65.31,31.67,96.98,2026-08-22
+CA,Placer,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Plumas,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Riverside,Sheet metal worker,65.31,31.67,96.98,2026-08-22
+CA,Sacramento,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,San Bernardino,Sheet metal worker,65.31,31.67,96.98,2026-08-22
+CA,San Francisco,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,San Joaquin,Sheet metal worker,52.34,48.83,101.17,2026-08-22
+CA,San Mateo,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Santa Clara,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Santa Cruz,Sheet metal worker,66.4,42.44,108.84,2026-08-22
+CA,Shasta,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Sierra,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Siskiyou,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Solano,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Sonoma,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Stanislaus,Sheet metal worker,50.52,54.23,104.75,2026-08-22
+CA,Sutter,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Tehama,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Trinity,Sheet metal worker,81.34,59,140.34,2026-08-22
+CA,Tuolumne,Sheet metal worker,50.52,54.23,104.75,2026-08-22
+CA,Yolo,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+CA,Yuba,Sheet metal worker,58.79,48.22,107.01,2026-08-22
+WA,Adams,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Asotin,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Benton,Sheet metal worker,52.5,33.84,86.34,2026-09-02
+WA,Chelan,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Clallam,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Clark,Sheet metal worker,57.99,37.18,95.17,2026-09-02
+WA,Columbia,Sheet metal worker,52.5,33.84,86.34,2026-09-02
+WA,Cowlitz,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Douglas,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Ferry,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Franklin,Sheet metal worker,52.5,33.84,86.34,2026-09-02
+WA,Garfield,Sheet metal worker,52.5,33.84,86.34,2026-09-02
+WA,Grant,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Grays Harbor,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Island,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Jefferson,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,King,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Kitsap,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Kittitas,Sheet metal worker,52.5,33.84,86.34,2026-09-02
+WA,Klickitat,Sheet metal worker,52.5,33.84,86.34,2026-09-02
+WA,Lewis,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Lincoln,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Mason,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Okanogan,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Pacific,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Pend Oreille,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Pierce,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,San Juan,Sheet metal worker,68.05,35.51,103.56,2026-03-04
+WA,Skagit,Sheet metal worker,68.05,35.51,103.56,2026-03-04
+WA,Skamania,Sheet metal worker,57.99,37.18,95.17,2026-09-02
+WA,Snohomish,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Spokane,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Stevens,Sheet metal worker,50.83,34.58,85.41,2026-09-02
+WA,Thurston,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Wahkiakum,Sheet metal worker,72.36,35.56,107.92,2026-03-04
+WA,Walla Walla,Sheet metal worker,52.5,33.84,86.34,2026-09-02
+WA,Whatcom,Sheet metal worker,68.05,35.51,103.56,2026-03-04
+WA,Whitman,Sheet metal worker,47.83,32.55,80.38,2026-03-04
+WA,Yakima,Sheet metal worker,52.5,33.84,86.34,2026-09-02
+CA,Alameda,Roofer,55,31.42,86.42,2026-08-22
+CA,Alpine,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Amador,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Butte,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Calaveras,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Colusa,Roofer,50.75,29.53,80.28,2026-08-22
+CA,El Dorado,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Fresno,Roofer,44.91,21.71,66.62,2026-02-22
+CA,Glenn,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Imperial,Roofer,43.12,14.57,57.69,2026-02-22
+CA,Kern,Roofer,44.91,21.71,66.62,2026-02-22
+CA,Kings,Roofer,44.91,21.71,66.62,2026-02-22
+CA,Lake,Roofer,55,31.42,86.42,2026-08-22
+CA,Los Angeles,Roofer,52.63,21.36,73.99,2025-08-22
+CA,Madera,Roofer,44.91,21.71,66.62,2026-02-22
+CA,Marin,Roofer,55,31.42,86.42,2026-08-22
+CA,Mariposa,Roofer,55.75,24.53,80.28,2026-08-22
+CA,Mendocino,Roofer,55,31.42,86.42,2026-08-22
+CA,Merced,Roofer,49.65,22.19,71.84,2025-02-22
+CA,Monterey,Roofer,28.68,9.79,38.47,2024-02-22
+CA,Napa,Roofer,55,31.42,86.42,2026-08-22
+CA,Nevada,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Orange,Roofer,52.63,21.36,73.99,2025-08-22
+CA,Placer,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Plumas,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Riverside,Roofer,52.63,21.36,73.99,2025-08-22
+CA,Sacramento,Roofer,50.75,29.53,80.28,2026-08-22
+CA,San Benito,Roofer,55,31.42,86.42,2026-08-22
+CA,San Bernardino,Roofer,52.63,21.36,73.99,2025-08-22
+CA,San Diego,Roofer,43.12,14.57,57.69,2026-02-22
+CA,San Francisco,Roofer,52.5,33.92,86.42,2026-08-22
+CA,San Joaquin,Roofer,50.75,29.53,80.28,2026-08-22
+CA,San Mateo,Roofer,52.5,33.92,86.42,2026-08-22
+CA,Santa Clara,Roofer,54.29,32.13,86.42,2026-08-22
+CA,Santa Cruz,Roofer,54.29,32.13,86.42,2026-08-22
+CA,Sierra,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Solano,Roofer,55,31.42,86.42,2026-08-22
+CA,Sonoma,Roofer,55,31.42,86.42,2026-08-22
+CA,Stanislaus,Roofer,49.65,22.19,71.84,2025-02-22
+CA,Tehama,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Tulare,Roofer,44.91,21.71,66.62,2026-02-22
+CA,Tuolumne,Roofer,55.75,24.53,80.28,2026-08-22
+CA,Ventura,Roofer,52.63,21.36,73.99,2025-08-22
+CA,Yolo,Roofer,50.75,29.53,80.28,2026-08-22
+CA,Yuba,Roofer,50.75,29.53,80.28,2026-08-22
+WA,Adams,Roofer,37,14.61,51.61,2026-09-02
+WA,Asotin,Roofer,37,14.61,51.61,2026-09-02
+WA,Benton,Roofer,37.11,15.09,52.2,2026-09-02
+WA,Chelan,Roofer,37,14.61,51.61,2026-09-02
+WA,Clallam,Roofer,53,17.7,70.7,2026-03-04
+WA,Clark,Roofer,47.01,23.86,70.87,2026-10-09
+WA,Columbia,Roofer,37,14.61,51.61,2026-09-02
+WA,Cowlitz,Roofer,52.87,17.83,70.7,2026-03-04
+WA,Douglas,Roofer,37,14.61,51.61,2026-09-02
+WA,Ferry,Roofer,37,14.61,51.61,2026-09-02
+WA,Franklin,Roofer,37.11,15.09,52.2,2026-09-02
+WA,Garfield,Roofer,37,14.61,51.61,2026-09-02
+WA,Grant,Roofer,37,14.61,51.61,2026-09-02
+WA,Grays Harbor,Roofer,52.87,17.83,70.7,2026-03-04
+WA,Island,Roofer,53,17.7,70.7,2026-03-04
+WA,Jefferson,Roofer,53,17.7,70.7,2026-03-04
+WA,King,Roofer,53,17.7,70.7,2026-03-04
+WA,Kitsap,Roofer,53,17.7,70.7,2026-03-04
+WA,Kittitas,Roofer,37.11,15.09,52.2,2026-09-02
+WA,Klickitat,Roofer,37.11,15.09,52.2,2026-09-02
+WA,Lewis,Roofer,52.87,17.83,70.7,2026-03-04
+WA,Lincoln,Roofer,37,14.61,51.61,2026-09-02
+WA,Mason,Roofer,53,17.7,70.7,2026-03-04
+WA,Okanogan,Roofer,37,14.61,51.61,2026-09-02
+WA,Pacific,Roofer,52.87,17.83,70.7,2026-03-04
+WA,Pend Oreille,Roofer,37,14.61,51.61,2026-09-02
+WA,Pierce,Roofer,52.87,17.83,70.7,2026-03-04
+WA,San Juan,Roofer,53,17.7,70.7,2026-03-04
+WA,Skagit,Roofer,53,17.7,70.7,2026-03-04
+WA,Skamania,Roofer,47.01,23.86,70.87,2026-10-09
+WA,Snohomish,Roofer,53,17.7,70.7,2026-03-04
+WA,Spokane,Roofer,37,14.61,51.61,2026-09-02
+WA,Stevens,Roofer,37,14.61,51.61,2026-09-02
+WA,Thurston,Roofer,52.87,17.83,70.7,2026-03-04
+WA,Wahkiakum,Roofer,52.87,17.83,70.7,2026-03-04
+WA,Walla Walla,Roofer,37,14.61,51.61,2026-09-02
+WA,Whatcom,Roofer,53,17.7,70.7,2026-03-04
+WA,Whitman,Roofer,37,14.61,51.61,2026-09-02
+WA,Yakima,Roofer,37.11,15.09,52.2,2026-09-02
+CA,Alameda,Glazier,61.74,36.86,98.6,2026-08-22
+CA,Alpine,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Amador,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Butte,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Calaveras,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Colusa,Glazier,48.77,38.48,87.25,2026-08-22
+CA,El Dorado,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Fresno,Glazier,52.1,31.69,83.79,2026-08-22
+CA,Glenn,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Imperial,Glazier,55.4,23.31,78.71,2026-02-22
+CA,Kern,Glazier,52.1,31.69,83.79,2026-08-22
+CA,Lassen,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Los Angeles,Glazier,63.08,28.4,91.48,2026-08-22
+CA,Madera,Glazier,52.1,31.69,83.79,2026-08-22
+CA,Marin,Glazier,61.74,36.86,98.6,2026-08-22
+CA,Mariposa,Glazier,52.1,31.69,83.79,2026-08-22
+CA,Merced,Glazier,52.1,31.69,83.79,2026-08-22
+CA,Modoc,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Monterey,Glazier,61.74,36.86,98.6,2026-08-22
+CA,Napa,Glazier,61.74,36.86,98.6,2026-08-22
+CA,Nevada,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Orange,Glazier,63.08,28.4,91.48,2026-08-22
+CA,Placer,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Plumas,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Riverside,Glazier,63.08,28.4,91.48,2026-08-22
+CA,Sacramento,Glazier,48.77,38.48,87.25,2026-08-22
+CA,San Benito,Glazier,61.74,36.86,98.6,2026-08-22
+CA,San Bernardino,Glazier,63.08,28.4,91.48,2026-08-22
+CA,San Diego,Glazier,55.4,23.31,78.71,2026-02-22
+CA,San Francisco,Glazier,61.74,36.86,98.6,2026-08-22
+CA,San Joaquin,Glazier,48.77,38.48,87.25,2026-08-22
+CA,San Luis Obispo,Glazier,52.1,31.69,83.79,2026-08-22
+CA,San Mateo,Glazier,61.74,36.86,98.6,2026-08-22
+CA,Santa Barbara,Glazier,63.08,28.4,91.48,2026-08-22
+CA,Santa Clara,Glazier,61.74,36.86,98.6,2026-08-22
+CA,Santa Cruz,Glazier,61.74,36.86,98.6,2026-08-22
+CA,Shasta,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Sierra,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Siskiyou,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Solano,Glazier,61.74,36.86,98.6,2026-08-22
+CA,Sonoma,Glazier,61.74,36.86,98.6,2026-08-22
+CA,Stanislaus,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Sutter,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Tehama,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Trinity,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Tuolumne,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Ventura,Glazier,63.08,28.4,91.48,2026-08-22
+CA,Yolo,Glazier,48.77,38.48,87.25,2026-08-22
+CA,Yuba,Glazier,48.77,38.48,87.25,2026-08-22
+WA,Adams,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Asotin,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Benton,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Chelan,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Clallam,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Clark,Glazier,54.82,23.64,78.46,2026-09-02
+WA,Columbia,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Cowlitz,Glazier,54.82,23.64,78.46,2026-09-02
+WA,Douglas,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Ferry,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Franklin,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Garfield,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Grant,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Grays Harbor,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Island,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Jefferson,Glazier,63.76,24.65,88.41,2026-09-02
+WA,King,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Kitsap,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Kittitas,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Klickitat,Glazier,54.82,23.64,78.46,2026-09-02
+WA,Lewis,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Lincoln,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Mason,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Okanogan,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Pacific,Glazier,18.01,10.65,28.66,2020-09-02
+WA,Pend Oreille,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Pierce,Glazier,63.76,24.65,88.41,2026-09-02
+WA,San Juan,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Skagit,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Skamania,Glazier,54.82,23.64,78.46,2026-09-02
+WA,Snohomish,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Spokane,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Stevens,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Thurston,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Wahkiakum,Glazier,54.82,23.64,78.46,2026-09-02
+WA,Walla Walla,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Whatcom,Glazier,63.76,24.65,88.41,2026-09-02
+WA,Whitman,Glazier,37.22,10.98,48.2,2026-09-02
+WA,Yakima,Glazier,37.22,10.98,48.2,2026-09-02
+CA,Alameda,Bricklayer / brick mason,57.09,33.86,90.95,2026-08-22
+CA,Alpine,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Amador,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Butte,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Calaveras,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Colusa,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Del Norte,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,El Dorado,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Fresno,Bricklayer / brick mason,51.75,32.95,84.7,2026-08-22
+CA,Glenn,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Humboldt,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Imperial,Bricklayer / brick mason,59.99,20.26,80.25,2026-08-22
+CA,Inyo,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,Kern,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,Kings,Bricklayer / brick mason,51.75,32.95,84.7,2026-08-22
+CA,Lake,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Lassen,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Los Angeles,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,Madera,Bricklayer / brick mason,51.75,32.95,84.7,2026-08-22
+CA,Marin,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Mariposa,Bricklayer / brick mason,51.75,32.95,84.7,2026-08-22
+CA,Mendocino,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Merced,Bricklayer / brick mason,51.75,32.95,84.7,2026-08-22
+CA,Modoc,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Mono,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,Monterey,Bricklayer / brick mason,54.95,34.78,89.73,2026-08-22
+CA,Napa,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Orange,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,Placer,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Plumas,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Riverside,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,Sacramento,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,San Benito,Bricklayer / brick mason,57.09,33.86,90.95,2026-08-22
+CA,San Bernardino,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,San Diego,Bricklayer / brick mason,50.09,20.16,70.25,2026-08-22
+CA,San Francisco,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,San Joaquin,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,San Luis Obispo,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,San Mateo,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Santa Barbara,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,Santa Clara,Bricklayer / brick mason,57.09,33.86,90.95,2026-08-22
+CA,Santa Cruz,Bricklayer / brick mason,54.95,34.78,89.73,2026-08-22
+CA,Shasta,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Sierra,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Siskiyou,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Solano,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Sonoma,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Stanislaus,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Sutter,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Tehama,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Trinity,Bricklayer / brick mason,57.37,35.88,93.25,2026-08-22
+CA,Tulare,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,Tuolumne,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Ventura,Bricklayer / brick mason,55.1,23.26,78.36,2026-08-22
+CA,Yolo,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+CA,Yuba,Bricklayer / brick mason,53.19,32.31,85.5,2026-08-22
+WA,Adams,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Asotin,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Benton,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Chelan,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Clallam,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Clark,Bricklayer / brick mason,51.47,27.72,79.19,2026-09-02
+WA,Columbia,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Cowlitz,Bricklayer / brick mason,51.47,27.72,79.19,2026-09-02
+WA,Douglas,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Ferry,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Franklin,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Garfield,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Grant,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Grays Harbor,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Island,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Jefferson,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,King,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Kitsap,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Kittitas,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Klickitat,Bricklayer / brick mason,51.47,27.72,79.19,2026-09-02
+WA,Lewis,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Lincoln,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Mason,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Okanogan,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Pacific,Bricklayer / brick mason,51.47,27.72,79.19,2026-09-02
+WA,Pend Oreille,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Pierce,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,San Juan,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Skagit,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Skamania,Bricklayer / brick mason,51.47,27.72,79.19,2026-09-02
+WA,Snohomish,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Spokane,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Stevens,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Thurston,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Wahkiakum,Bricklayer / brick mason,51.47,27.72,79.19,2026-09-02
+WA,Walla Walla,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Whatcom,Bricklayer / brick mason,57.29,24.71,82,2026-09-02
+WA,Whitman,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02
+WA,Yakima,Bricklayer / brick mason,41.79,22.05,63.84,2026-09-02

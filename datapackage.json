@@ -1,0 +1,34 @@
+{
+  "name": "prevailing-wage-packages-ca-wa-2026",
+  "title": "Prevailing Wage Packages by County: California and Washington (2026)",
+  "version": "1.0.0",
+  "homepage": "https://prevailingwagedata.com/reports/prevailing-wage-report-2026",
+  "licenses": [{ "name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Attribution 4.0" }],
+  "contributors": [{ "title": "Prevailing Wage Data", "path": "https://prevailingwagedata.com", "email": "contact@prevailingwagedata.com", "role": "publisher" }],
+  "sources": [
+    { "title": "California Department of Industrial Relations, General Prevailing Wage Determinations 2026-2", "path": "https://www.dir.ca.gov/OPRL/2026-2/PWD/index.htm" },
+    { "title": "Washington State Department of Labor & Industries, journey-level prevailing wage rates", "path": "https://secure.lni.wa.gov/wagelookup/rates/journey-level-rates" }
+  ],
+  "keywords": ["prevailing wage", "construction", "public works", "California", "Washington", "wages"],
+  "resources": [
+    {
+      "name": "prevailing-wage-packages",
+      "path": "prevailing-wage-packages-ca-wa-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "state", "type": "string", "constraints": { "enum": ["CA", "WA"] } },
+          { "name": "county", "type": "string" },
+          { "name": "trade", "type": "string" },
+          { "name": "basic_hourly_rate", "type": "number", "description": "USD per hour" },
+          { "name": "fringe", "type": "number", "description": "Employer fringe payments, USD per hour" },
+          { "name": "total_hourly_package", "type": "number", "description": "basic_hourly_rate + fringe, USD per hour" },
+          { "name": "rate_issued_or_effective", "type": "date", "description": "CA: determination issue date. WA: rate effective date." }
+        ],
+        "primaryKey": ["state", "county", "trade"]
+      }
+    }
+  ]
+}
