@@ -1,5 +1,7 @@
 # Prevailing Wage Packages by County: California and Washington (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24856829.svg)](https://doi.org/10.5281/zenodo.24856829)
+
 A county-level dataset of prevailing wage rates for six construction trades in California and Washington, built only from the official state determinations. It is the dataset behind the [Prevailing Wage Report 2026](https://prevailingwagedata.com/reports/prevailing-wage-report-2026).
 
 - **Rows:** 547 county × trade rates
@@ -52,7 +54,7 @@ Data retrieved in November 2026.
 
 ## Citation
 
-> Prevailing Wage Data (2026). *Prevailing Wage Packages by County: California and Washington (2026)* [Data set]. https://prevailingwagedata.com/reports/prevailing-wage-report-2026
+> Prevailing Wage Data (2026). *Prevailing Wage Packages by County: California and Washington (2026)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24856829
 
 ## Updates and contact
 
