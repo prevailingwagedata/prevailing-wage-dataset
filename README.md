@@ -10,7 +10,7 @@ A county-level dataset of prevailing wage rates for six construction trades in C
 - **Unit:** US dollars per hour, straight time
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Publisher:** Prevailing Wage Data (https://prevailingwagedata.com)
-- **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.24856829) · [Kaggle](https://www.kaggle.com/datasets/prevailingwagedata/prevailing-wage-rates-by-county-ca-and-wa-2026)
+- **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.24856829) · [Kaggle](https://www.kaggle.com/datasets/prevailingwagedata/prevailing-wage-rates-by-county-ca-and-wa-2026) · [Hugging Face](https://huggingface.co/datasets/prevailingwagedata/prevailing-wage-rates-by-county)
 
 ## Files
 
