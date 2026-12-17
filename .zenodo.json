@@ -1,7 +1,7 @@
 {
   "title": "Prevailing Wage Packages by County: California, Washington and New York (2026)",
   "upload_type": "dataset",
-  "description": "<p>County-level prevailing wage rates (basic hourly rate, fringe and total hourly package) for six construction trades in 57 California, 39 Washington and 62 New York counties, compiled only from the official California DIR (period 2026-2), Washington L&amp;I journey-level and New York NYSDOL Article 8 (2026-2027) determinations. 803 rows, CSV with Frictionless schema. Version 2.0 adds New York State.</p><p>Companion report (California and Washington): <a href=\"https://prevailingwagedata.com/reports/prevailing-wage-report-2026\">Prevailing Wage Report 2026</a>. Current New York rates by county: <a href=\"https://prevailingwagedata.com/new-york\">prevailingwagedata.com/new-york</a>.</p>",
+  "description": "<p>County-level prevailing wage rates (basic hourly rate, fringe and total hourly package) for six construction trades in 58 California, 39 Washington and 57 New York counties, compiled only from the official California DIR (period 2026-2), Washington L&amp;I journey-level and New York NYSDOL Article 8 (2026-2027) determinations. 807 rows, CSV with Frictionless schema. Version 2.1 adds Contra Costa County, removes two New York rows that cannot be computed reliably and corrects the New York coverage (the five New York City boroughs are not included).</p><p>Companion report (California and Washington): <a href=\"https://prevailingwagedata.com/reports/prevailing-wage-report-2026\">Prevailing Wage Report 2026</a>. Current New York rates by county: <a href=\"https://prevailingwagedata.com/new-york\">prevailingwagedata.com/new-york</a>.</p>",
   "creators": [
     {
       "name": "Prevailing Wage Data"
@@ -34,6 +34,6 @@
       "resource_type": "other"
     }
   ],
-  "version": "2.0.0",
+  "version": "2.1.0",
   "language": "eng"
 }
