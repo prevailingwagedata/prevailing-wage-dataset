@@ -1,8 +1,8 @@
 {
   "name": "prevailing-wage-packages-2026",
-  "title": "Prevailing Wage Packages by County: California, Washington and New York (2026)",
-  "version": "2.1.0",
-  "homepage": "https://prevailingwagedata.com/reports/prevailing-wage-report-2026",
+  "title": "Prevailing Wage Packages by County in Seven US States (2026): CA, WA, NY, IL, MN, MO, OR",
+  "version": "3.0.0",
+  "homepage": "https://prevailingwagedata.com/cite-our-data",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -30,6 +30,22 @@
     {
       "title": "New York State Department of Labor, Article 8 prevailing wage schedules 2026-2027",
       "path": "https://apps.labor.ny.gov/wpp/publicViewPWChanges.do"
+    },
+    {
+      "title": "Illinois Department of Labor, prevailing wage rates by county (posted 2026-12-15)",
+      "path": "https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html"
+    },
+    {
+      "title": "Minnesota Department of Labor and Industry, commercial prevailing wage rates (effective 2026-12-07)",
+      "path": "https://secure.doli.state.mn.us/prevwage/list.php?type=commercial"
+    },
+    {
+      "title": "Missouri Department of Labor and Industrial Relations, Division of Labor Standards, Annual Wage Order No. 33",
+      "path": "https://laborwebapps.mo.gov/dls/prevailingwage"
+    },
+    {
+      "title": "Oregon Bureau of Labor and Industries, Prevailing Wage Rates for Public Works Contracts (effective 2026-09-03, amended 2026-10-05)",
+      "path": "https://www.oregon.gov/boli/employers/Pages/prevailing-wage-rates.aspx"
     }
   ],
   "keywords": [
@@ -39,6 +55,10 @@
     "California",
     "Washington",
     "New York",
+    "Illinois",
+    "Minnesota",
+    "Missouri",
+    "Oregon",
     "wages"
   ],
   "resources": [
@@ -57,7 +77,11 @@
               "enum": [
                 "CA",
                 "WA",
-                "NY"
+                "NY",
+                "IL",
+                "MN",
+                "MO",
+                "OR"
               ]
             }
           },
@@ -72,28 +96,31 @@
           {
             "name": "basic_hourly_rate",
             "type": "number",
-            "description": "USD per hour"
+            "description": "USD per hour. Blank for Missouri, which publishes one rate that already includes fringe"
           },
           {
             "name": "fringe",
             "type": "number",
-            "description": "Employer fringe payments, USD per hour"
+            "description": "Employer fringe payments, USD per hour. Blank for Missouri"
           },
           {
             "name": "total_hourly_package",
             "type": "number",
-            "description": "basic_hourly_rate + fringe, USD per hour"
+            "description": "basic_hourly_rate + fringe, USD per hour (Missouri: the published rate, fringe included)"
           },
           {
             "name": "rate_issued_or_effective",
             "type": "date",
-            "description": "CA: determination issue date. WA and NY: rate effective date."
+            "description": "CA: determination issue date. IL: date IDOL posted the county schedule. WA, NY, MN, MO, OR: rate effective date."
           }
         ],
         "primaryKey": [
           "state",
           "county",
           "trade"
+        ],
+        "missingValues": [
+          ""
         ]
       }
     },

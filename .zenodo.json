@@ -1,7 +1,7 @@
 {
-  "title": "Prevailing Wage Packages by County: California, Washington and New York (2026)",
+  "title": "Prevailing Wage Packages by County in Seven US States (2026): CA, WA, NY, IL, MN, MO, OR",
   "upload_type": "dataset",
-  "description": "<p>County-level prevailing wage rates (basic hourly rate, fringe and total hourly package) for six construction trades in 58 California, 39 Washington and 57 New York counties, compiled only from the official California DIR (period 2026-2), Washington L&amp;I journey-level and New York NYSDOL Article 8 (2026-2027) determinations. 807 rows, CSV with Frictionless schema. Version 2.1 adds Contra Costa County, removes two New York rows that cannot be computed reliably and corrects the New York coverage (the five New York City boroughs are not included).</p><p>Companion report (California and Washington): <a href=\"https://prevailingwagedata.com/reports/prevailing-wage-report-2026\">Prevailing Wage Report 2026</a>. Current New York rates by county: <a href=\"https://prevailingwagedata.com/new-york\">prevailingwagedata.com/new-york</a>.</p>",
+  "description": "<p>County-level prevailing wage rates (basic hourly rate, fringe and total hourly package) for six construction trades in seven US states, compiled only from the official state publications: California DIR (period 2026-2), Washington L&amp;I journey-level rates, New York NYSDOL Article 8 (2026-2027), Illinois IDOL county schedules (posted 2026-12-15), Minnesota DLI commercial rates (effective 2026-12-07), Missouri Annual Wage Order No. 33 and Oregon BOLI's rate book (effective 2026-09-03, amended 2026-10-05). 2,403 rows, CSV with Frictionless schema. Version 3.0 adds Illinois (102 counties), Minnesota (87), Missouri (77 counties with surveyed rates) and Oregon (36); the 807 rows of version 2.1 are unchanged.</p><p>Current rates for every trade and county: <a href=\"https://prevailingwagedata.com\">prevailingwagedata.com</a>. How to cite: <a href=\"https://prevailingwagedata.com/cite-our-data\">prevailingwagedata.com/cite-our-data</a>.</p>",
   "creators": [
     {
       "name": "Prevailing Wage Data"
@@ -16,6 +16,10 @@
     "California",
     "Washington",
     "New York",
+    "Illinois",
+    "Minnesota",
+    "Missouri",
+    "Oregon",
     "labor economics"
   ],
   "related_identifiers": [
@@ -32,8 +36,13 @@
       "identifier": "https://prevailingwagedata.com/new-york",
       "relation": "isSupplementTo",
       "resource_type": "other"
+    },
+    {
+      "identifier": "https://prevailingwagedata.com/cite-our-data",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
     }
   ],
-  "version": "2.1.0",
+  "version": "3.0.0",
   "language": "eng"
 }
